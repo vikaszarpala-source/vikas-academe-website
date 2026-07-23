@@ -20,3 +20,16 @@ Vikas Zarpala
 
 ## 📌 Internship
 Web Development Internship – InAmigos Foundation
+## 📸 Website Preview
+
+### Home Page
+![Home](home.png)
+
+### About Us
+![About](about.png)
+
+### Services
+![Services](services.png)
+
+### course
+![course](course.png)
