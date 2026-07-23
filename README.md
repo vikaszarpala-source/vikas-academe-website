@@ -1,15 +1,22 @@
-# vikas-academe-website
+# Vikas Academe Website
 
-## Description
-An AI-generated educational website created using Wix AI Website Builder and customized by me as part of my Web Development Internship.
+## 📖 Description
+Vikas Academe is an AI-generated educational website created using Wix AI Website Builder and customized by me as part of my Web Development Internship.
 
-## Features
+## ✨ Features
 - Responsive design
 - Home, About, Services, FAQ, and Contact pages
 - Professional educational website layout
+- Student-focused learning platform
 
-## Live Website
+## 🌐 Live Website
 https://vikaszarpala.wixsite.com/personal-profile-web
 
-## Tools Used
+## 🛠️ Tools Used
 - Wix AI Website Builder
+
+## 👨‍💻 Developed By
+Vikas Zarpala
+
+## 📌 Internship
+Web Development Internship – InAmigos Foundation
