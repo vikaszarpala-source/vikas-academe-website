@@ -1,7 +1,7 @@
-# Vikas Academe Website
+# Free Academe Website
 
 ## 📖 Description
-Vikas Academe is an AI-generated educational website created using Wix AI Website Builder and customized by me as part of my Web Development Internship.
+Free Academe is an AI-generated educational website created using Wix AI Website Builder and customized by me as part of my Web Development Internship.
 
 ## ✨ Features
 - Responsive design
